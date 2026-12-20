@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Kiwi 64 - RetroGamingFAQ</title>
+  <meta property="og:title" content="Kiwi 64 - RetroGamingFAQ">
+  <meta property="og:image" content="https://r2.retrogamingfaq.com/itchio/kiwi-64/img-1.jpg">
+  <meta property="og:description" content="Useful guides, game reviews and more">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/png" href="../Pixel_disc.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="../css/font.css">
+</head>
+
+<body>
+  <!--Nav-->
+  <div class="container-fluid text-center py-12 px-0 fg-white bg-accent bg-gradient fg-contrast-accent">
+    <h1 class="fw-bold">RetroGamingFAQ</h1>
+    <h4 class="mt-6 opacity-75">Useful guides, game reviews and more</h4>
+    <a class="btn-solid btn-styled theme-secondary mt-6" href="../index.html" role="button">Site homepage</a>
+  </div>
+  <!--Info-->
+  <div class="container mt-6">
+    <h2 class="fw-bold mb-3">Kiwi 64</h2>
+    <h5 class="fg-secondary">Published: 19/12/2026</h5>
+    <h5 class="fg-secondary">Tags: <span class="chip theme-accent"><i class="bi bi-shop-window"></i> Itch.io</span></h5>
+    <!--Carousel-->
+    <div id="carouselExample" class="carousel carousel-overlay slide mt-6">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://r2.retrogamingfaq.com/itchio/kiwi-64/img-1.jpg" class="d-block w-100"
+            alt="Kiwi 64 logo, retro">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/itchio/kiwi-64/img-2.jpg" class="d-block w-100"
+            alt="Kiwi character, there are NPCs that are grapes">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/itchio/kiwi-64/img-3.jpg" class="d-block w-100"
+            alt="A large worm NPC with sharp teeth, there are music notes to collect">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/itchio/kiwi-64/img-4.jpg" class="d-block w-100"
+            alt="Kiwi character and musical note item, on a green platform">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/itchio/kiwi-64/img-5.jpg" class="d-block w-100"
+            alt="Kiwi character and magical lamp item, appearing on top of the worm NPC">
+        </div>
+        <div class="carousel-item">
+          <img src="https://r2.retrogamingfaq.com/itchio/kiwi-64/img-6.jpg" class="d-block w-100"
+            alt="The player has collected 4 bonus letter items that spell KIWI">
+        </div>
+      </div>
+      <div class="carousel-overlay-controls">
+        <div>
+          <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample"
+            data-bs-slide="prev">
+            <span class="carousel-icon-prev" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample"
+            data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!--Review-->
+    <p class="mt-6">I found this game while I was searching for more N64 style indie games to play. Interestingly, there is
+      a connection to <a href="../steam/hop-n-marty-demo.html" class="theme-accent">Hop ‘n’ Marty</a>, which I already reviewed. The titular character introduced in the successor game to
+      Kiwi 64 (<a href="https://siactro.itch.io/macbat64" class="theme-accent">Macbat 64</a>, developed by Siactro) also features in Hop ‘n’ Marty (developed by Evilkookey Games). Anyway,
+      this is another 3D platformer, this time inspired by Banjoe Kazooie. It definitely feels less polished than
+      Evilkookey’s game, but it still manages to be fun. There are some differences. You take fall damage (which you can
+      avoid if you spin jump before you land). The main objective is to collect five magical lamps to defeat your foe
+      (an evil melon). As I mentioned, it has its quirks but it is worth playing if you are sampling a bunch of low-poly
+      indies. It’s also <a href="https://siactro.itch.io/kiwi-64" class="theme-accent">free</a>.
+
+    </p>
+  </div>
+  <!--Footer-->
+  <div class="container text-center my-8 fg-secondary">
+    <p>&copy <span id="currentyear"></span> Luke O'Brien</p>
+  </div>
+
+  <script>
+    const d = new Date();
+    let year = d.getFullYear();
+    document.getElementById("currentyear").innerHTML = year;
+  </script>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
