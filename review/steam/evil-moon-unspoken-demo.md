@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Evil Moon: Unspoken (Demo)"
+title: 'Evil Moon: Unspoken (Demo)'
 description: Published 30/11/2026
-image: https://r2.retrogamingfaq.com/steam/evil-moon-unspoken-demo/img-1.jpg
+image: 'https://r2.retrogamingfaq.com/steam/evil-moon-unspoken-demo/img-1.jpg'
 ---
 
 # Game reviews
