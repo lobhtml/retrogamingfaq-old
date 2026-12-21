@@ -28,16 +28,11 @@
 body {
   padding: 0;
   margin: 0;
-  font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-family: Geist, sans-serif;
   font-size: 16px;
   line-height: 1.5;
   color: $body-text-color;
 }
-
-  :root {
-    --bs-body-font-family: "Geist", system-ui, sans-serif;
-    --bs-font-mono: "Geist Mono", ui-monospace, monospace;
-  }
 
 #skip-to-content {
   height: 1px;
