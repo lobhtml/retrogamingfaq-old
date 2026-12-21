@@ -31,17 +31,14 @@
       {{ content }}
 
       <footer class="site-footer">
- <div class="container text-center my-8 fg-secondary">
-    <p>&copy <span id="currentyear"></span> Luke O'Brien</p>
-  </div>
+        <p>&copy; <span id=demo></span>  Luke O'Brien. A GitHub Pages site using a modified <a href="https://github.com/pages-themes/cayman" target="_blank">Jekyll theme</a></p>
       </footer>
 
-      
-  <script>
-    const d = new Date();
-    let year = d.getFullYear();
-    document.getElementById("currentyear").innerHTML = year;
-  </script>
+      <script>
+      const d = new Date();
+      let year = d.getFullYear();
+      document.getElementById("demo").innerHTML = year;
+      </script>
     </main>
   </body>
 </html>
