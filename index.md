@@ -6,4 +6,4 @@ description: Useful guides, game reviews and more
 
 # Game reviews
 
-[Browse](index.md)
+<i class="bi bi-link-45deg"></i> [Browse](index.md)
