@@ -2,7 +2,7 @@
 layout: default
 title: 'Accursed (Demo)'
 description: 'Published: 06/12/2026'
-image: https://r2.retrogamingfaq.com/steam/accursed-demo/img-1.jpg
+image: 'https://r2.retrogamingfaq.com/steam/accursed-demo/img-1.jpg'
 ---
 
 ![Accursed game logo, like Castlevania](https://r2.retrogamingfaq.com/steam/accursed-demo/img-1.jpg)
