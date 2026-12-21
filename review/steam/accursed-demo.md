@@ -1,7 +1,7 @@
 ---
 layout: default
-title: 'Accursed (Demo)'
-description: 'Published: 06/12/2026'
+title: "Accursed (Demo)"
+description: "Published: 06/12/2026"
 image: 'https://r2.retrogamingfaq.com/steam/accursed-demo/img-1.jpg'
 ---
 
