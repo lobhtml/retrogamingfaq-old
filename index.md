@@ -1,11 +1,9 @@
 ---
 layout: default
-title: Another page
-description: This is just another page
+title: RetroGamingFAQ
+description: Useful guides, game reviews and more
 ---
 
-## Welcome to another page
+# Game reviews
 
-_yay_
-
-[back](./)
+[Evil Moon: Unspoken (Demo)](index.md)
