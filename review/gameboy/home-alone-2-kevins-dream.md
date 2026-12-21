@@ -1,7 +1,7 @@
 ---
 layout: default
-title: 'Home Alone 2: Kevin's Dream (Prototype)'
-description: 'Published: 01/12/2026'
+title: "Home Alone 2: Kevin's Dream (Prototype)"
+description: "Published: 01/12/2026"
 image: 'https://r2.retrogamingfaq.com/gameboy/home-alone-2-kevins-dream/img-1.png'
 ---
 
