@@ -1,4 +1,4 @@
 title: RetroGamingFAQ
 description: Useful guides, game reviews and more
 google_analytics:
-theme: jekyll-theme-cayman
+remote_theme: lobhtml/cayman-theme-copy@v0.2.0
