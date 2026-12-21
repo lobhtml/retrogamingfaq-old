@@ -5,7 +5,7 @@ description: 'Published: 30/11/2026'
 image: 'https://r2.retrogamingfaq.com/steam/evil-moon-unspoken-demo/img-1.jpg'
 ---
 
-## Tags: Steam <span class="chip">Basic chip</span>
+### Tags: <span class="chip theme-secondary">Steam <i class="bi bi-steam"></i></span>
 
 ![The San Juan Mountains are beautiful](https://r2.retrogamingfaq.com/steam/evil-moon-unspoken-demo/img-1.jpg)
 
