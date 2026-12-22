@@ -358,12 +358,16 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: left;
+  align-items: center;
   border: 1px solid DimGrey;
 
     @include small {
     padding: 1rem;
   }
+}
+
+.alert p {
+  margin: 0;
 }
 
 .site-footer {
