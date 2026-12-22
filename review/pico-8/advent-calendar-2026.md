@@ -2,7 +2,7 @@
 layout: default
 title: "Elf Cannon & Elves vs AI (PICO-8)"
 description: "Published: 22/12/2026"
-image: 'https://r2.retrogamingfaq.com/steam/accursed-demo/img-1.jpg'
+image: 'https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-4.png'
 ---
 
 # Elf Cannon
