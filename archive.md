@@ -2,7 +2,7 @@
 layout: default
 title: RetroGamingFAQ
 description: Useful guides, game reviews and more
-image: Pixel_disc.png
+image: ../Pixel_disc.png
 ---
 
 # Game reviews
