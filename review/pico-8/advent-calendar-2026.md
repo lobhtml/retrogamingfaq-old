@@ -22,6 +22,6 @@ This is a really well-made PICO-8 cart. It was featured in last year's [2025 Adv
 
 I had to try this one. This is a very simple horizontal shooter. Alongside either a second player or the computer, you must defend the workshop against waves of hostile robots that emerge from a data centre. It isn’t incredibly challenging but that is definitely a strength if you’re looking for a casual festive game. It is fun to play and the power-ups are neat. The Santa Claude boss is very clever. I also like the sprite design in general. This cart was featured in this year’s [2026 Advent Calendar](www.lexaloffle.com/bbs/?pid=200149).
 
-![Accursed game logo, like Castlevania](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-1.png)
-![Accursed game logo, like Castlevania](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-1.png)
-![Accursed game logo, like Castlevania](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-1.png)
+![Accursed game logo, like Castlevania](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-2.png)
+![Accursed game logo, like Castlevania](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-3.png)
+![Accursed game logo, like Castlevania](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-4.png)
