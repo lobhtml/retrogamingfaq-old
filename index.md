@@ -7,6 +7,7 @@ image: Pixel_disc.png
 
 # Game reviews
 
+[Kero Quest 64 (Demo)](review/steam/kero-quest-64-demo.md)<br>
 [Hop 'n' Karty (Demo)](review/steam/hop-n-karty-demo.md)<br>
 [Accursed (Demo)](review/steam/accursed-demo.md)<br>
 [Home Alone 2: Kevin's Dream (Prototype)](review/gameboy/home-alone-2-kevins-dream.md)<br>
