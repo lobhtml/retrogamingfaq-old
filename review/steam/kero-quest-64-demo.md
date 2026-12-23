@@ -2,7 +2,7 @@
 layout: default
 title: "Kero Quest 64 (Demo)"
 description: "Published: 09/12/2026"
-image: 'https://r2.retrogamingfaq.com/review/steam/hop-n-karty-demo/img-1.jpg'
+image: 'https://r2.retrogamingfaq.com/review/steam/kero-quest-64-demo/img-1.png'
 ---
 
 ![Kero Quest 64 logo, bright, retro, colourful](https://r2.retrogamingfaq.com/review/steam/kero-quest-64-demo/img-1.png)
