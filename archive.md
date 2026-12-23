@@ -16,7 +16,7 @@ image: Pixel_disc.png
 [Evil Moon: Unspoken (Demo)](review/steam/evil-moon-unspoken-demo.md)<br>
 
 ### PICO-8 Fantasy Console
-[Elf Cannon & Elves vs AI (PICO-8)](review/pico-8/advent-calendar-2026.md)<br>
+[Elf Cannon / Elves vs AI (PICO-8)](review/pico-8/advent-calendar-2026.md)<br>
 
 ### Itch.io
 [Kiwi 64 (Free)](review/itchio/kiwi-64.md)<br>
