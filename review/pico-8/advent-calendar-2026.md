@@ -20,7 +20,7 @@ This is a really well-made PICO-8 cart. It was featured in last year's [2025 Adv
 
 ![Elves vs AI start screen, a horizontal shooter, festive theme, there are two elves with pistols](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-1.png)
 
-I had to try this one. This is a very simple horizontal shooter. Alongside either a second player or the computer, you must defend the workshop against waves of hostile robots that emerge from a data centre. It isn’t incredibly challenging but that is definitely a strength if you’re looking for a casual festive game. It is fun to play and the power-ups are neat. The Santa Claude boss is very clever. I also like the sprite design in general. This cart was featured in this year’s [2026 Advent Calendar](www.lexaloffle.com/bbs/?pid=200149).
+I had to try this one. This is a very simple horizontal shooter. Alongside either a second player or the computer, you must defend the workshop against waves of hostile robots that emerge from a data centre. It isn’t incredibly challenging but that is definitely a strength if you’re looking for a casual festive game. It is fun to play and the power-ups are neat. The Santa Claude boss is very clever. I also like the sprite design in general. This cart was featured in this year’s [2026 Advent Calendar](https://www.lexaloffle.com/bbs/?pid=200149).
 
 ![The elves fight back against a wave of hostile robots, there is a data centre to the right](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-2.png)
 ![The player uses a special move, it clears the screen, it reads YOU SHALL NOT PASS!](https://r2.retrogamingfaq.com/pico-8/advent-calendar-2026/elves-vs-ai/img-3.png)
