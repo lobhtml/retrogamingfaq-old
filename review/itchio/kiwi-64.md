@@ -2,7 +2,7 @@
 layout: default
 title: "Kiwi 64 (PC)"
 description: "Published: 19/12/2026"
-image: 'https://r2.retrogamingfaq.com/itchio/kiwi-64/img-1.jpg'
+image: 'https://r2.retrogamingfaq.com/review/itchio/kiwi-64/img-1.jpg'
 ---
 
 ![Kiwi 64 logo, retro](https://r2.retrogamingfaq.com/review/itchio/kiwi-64/img-1.jpg)
