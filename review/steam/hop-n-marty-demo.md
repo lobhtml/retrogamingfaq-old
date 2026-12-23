@@ -15,5 +15,5 @@ In a [recent review](https://retrogamingfaq.com/review/steam/hop-n-karty-demo.ht
 ![Marty is about to free a trapped pygmy](https://r2.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-3.jpg)
 ![A platforming section, there are rotating platforms and bananas to collect](https://r2.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-4.jpg)
 ![Marty swims underwater, there are bubble icons that represent the oxygen level](https://r2.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-5.jpg)
-![Hop enters a cave, there's purple crystals, the player is looking for a trapped pygmy](https://r2.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-6.jpg)
+![Hop enters a cave, there are purple crystals, the player is looking for a trapped pygmy](https://r2.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-6.jpg)
 ![A hut, there's a console that looks like an N64 beside a CRT TV](https://r2.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-7.jpg)
