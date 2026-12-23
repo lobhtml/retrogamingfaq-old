@@ -5,7 +5,7 @@ description: "Published: 17/12/2026"
 image: 'https://r2.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-1.jpg'
 ---
 
-![Hop 'n' Marty logo, start screen, retro](https://r2.retrogamingfaq.com/ewview/steam/hop-n-marty-demo/img-1.jpg)
+![Hop 'n' Marty logo, start screen, retro](https://r2.retrogamingfaq.com/review/steam/hop-n-marty-demo/img-1.jpg)
 
 In a [recent review](https://retrogamingfaq.com/review/steam/hop-n-karty-demo.html), I covered the companion kart racing game by the same developer, featuring the same characters. I really like how these N64-inspired games are designed. They are very simple and nothing is over-engineered. This is the 3D platformer version. You play as both Hop (a tiny frog) and Marty (a marmoset monkey). The goal is to free 10 trapped pygmies, and there’s the optional goal of collecting 100 bananas. You can access secret underground locations by taking control of Hop, who can jump higher than Marty (with the help of its tongue). I don’t have any complaints. I enjoyed the demo (about an hour long if you take your time). 
 
