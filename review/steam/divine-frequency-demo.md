@@ -13,5 +13,5 @@ This is a combination of different things. There’s Doom-like FPS action, survi
 
 ![Mysterious drawing on the wall, glowing plants below](https://r2.retrogamingfaq.com/review/steam/divine-frequency-demo/img-2.jpg)
 ![Creature approaches, the player has their pistol drawn, Doom-like FPS gameplay](https://r2.retrogamingfaq.com/review/steam/divine-frequency-demo/img-3.jpg)
-![A distorted view of a ghost-like creature](https://r2.retrogamingfaq.com/steam/review/divine-frequency-demo/img-4.jpg)
-![Divine Frequency demo end screen](https://r2.retrogamingfaq.com/steam/review/divine-frequency-demo/img-5.jpg)
+![A distorted view of a ghost-like creature](https://r2.retrogamingfaq.com/review/steam/divine-frequency-demo/img-4.jpg)
+![Divine Frequency demo end screen](https://r2.retrogamingfaq.com/review/steam/divine-frequency-demo/img-5.jpg)
