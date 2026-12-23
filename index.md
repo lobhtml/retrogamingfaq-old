@@ -5,6 +5,10 @@ description: Useful guides, game reviews and more
 image: Pixel_disc.png
 ---
 
+# Recent posts
+
+[Is this Pokemon Diamond DS cart fake or real?](blog/pokemon-ds-cart.md)
+
 # Game reviews
 
 [Elf Cannon / Elves vs AI (PICO-8)](review/pico-8/advent-calendar-2026.md)<br>
